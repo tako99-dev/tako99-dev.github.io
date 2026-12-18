@@ -22,29 +22,31 @@
   <main class="page">
     <!-- 名前と自己紹介 -->
     <header class="profile">
-      <img class="avatar" src="images/avatar.png" alt="ko_k__78 のアイコン（猫を頭にのせた人のイラスト）" width="88" height="88">
+      <img class="avatar" src="images/avatar.png" alt="ko_k__78 のアイコン（猫を頭にのせた人のイラスト）" width="96" height="96">
       <h1 class="name">ko_k__78</h1>
       <p class="bio">IT系を目指して勉強中の社会人。<br>日々のことをXやnoteで発信中です。<br>夢はカフェ経営です。</p>
     </header>
 
-    <!-- リンク -->
-    <nav class="links" aria-label="リンク">
-      <a class="link" href="https://x.com/ko_k__78" target="_blank" rel="noopener">
-        <span class="link-label">X</span><span class="link-sub">ふだんの発信</span>
-      </a>
-      <a class="link" href="https://www.threads.com/@ko_k__78" target="_blank" rel="noopener">
-        <span class="link-label">Threads</span><span class="link-sub">日々のつぶやき</span>
-      </a>
-      <a class="link" href="https://note.com/ko_k__78" target="_blank" rel="noopener">
-        <span class="link-label">note</span><span class="link-sub">日々の記録</span>
-      </a>
-      <a class="link" href="https://kok78.substack.com" target="_blank" rel="noopener">
-        <span class="link-label">Substack</span><span class="link-sub">英語での発信</span>
-      </a>
-      <a class="link" href="https://github.com/tako99-dev" target="_blank" rel="noopener">
-        <span class="link-label">GitHub</span><span class="link-sub">作ったもの</span>
-      </a>
-    </nav>
+    <!-- X（3つのアカウント。増やすときは同じ形の行を1行足す） -->
+    <section id="x-accounts" class="links" aria-labelledby="x-accounts-title">
+      <h2 id="x-accounts-title">X <small>3つのアカウントで発信中</small></h2>
+      <div class="tabs">
+        <a class="tab" href="https://x.com/ko_k__78" target="_blank" rel="noopener"><span class="label">つくる・学ぶ</span><span class="sub">@ko_k__78</span></a>
+        <a class="tab" href="https://x.com/ko_lf__78" target="_blank" rel="noopener"><span class="label">趣味</span><span class="sub">@ko_lf__78</span></a>
+        <a class="tab" href="https://x.com/ko_pic__78" target="_blank" rel="noopener"><span class="label">写真</span><span class="sub">@ko_pic__78</span></a>
+      </div>
+    </section>
+
+    <!-- そのほかのリンク -->
+    <section id="links-other" class="links" aria-labelledby="links-other-title">
+      <h2 id="links-other-title">そのほか</h2>
+      <div class="tabs">
+        <a class="tab" href="https://www.threads.com/@ko_k__78" target="_blank" rel="noopener"><span class="label">Threads</span><span class="sub">日々のつぶやき</span></a>
+        <a class="tab" href="https://note.com/ko_k__78" target="_blank" rel="noopener"><span class="label">note</span><span class="sub">日々の記録</span></a>
+        <a class="tab" href="https://kok78.substack.com" target="_blank" rel="noopener"><span class="label">Substack</span><span class="sub">英語での発信</span></a>
+        <a class="tab" href="https://github.com/tako99-dev" target="_blank" rel="noopener"><span class="label">GitHub</span><span class="sub">作ったもの</span></a>
+      </div>
+    </section>
 
     <!-- 副業（準備ができたら hidden を外す） -->
     <section id="side-business" class="links" aria-label="副業" hidden>
@@ -53,41 +55,43 @@
     <!-- 勉強中 -->
     <section id="skills-learning" class="skills" aria-labelledby="skills-learning-title">
       <h2 id="skills-learning-title">勉強中</h2>
-      <ul>
-        <li class="skill"><span>Java</span><span class="level level-learning">勉強中</span></li>
-        <li class="skill"><span>HTML / CSS</span><span class="level level-learning">勉強中</span></li>
-        <li class="skill"><span>Linux</span><span class="level level-learning">勉強中</span></li>
+      <ul class="tabs">
+        <li class="tab skill"><span>Java</span><span class="level level-learning">勉強中</span></li>
+        <li class="tab skill"><span>HTML / CSS</span><span class="level level-learning">勉強中</span></li>
+        <li class="tab skill"><span>Linux</span><span class="level level-learning">勉強中</span></li>
       </ul>
     </section>
 
     <!-- アプリ開発中（できあがったら、名前やリンクを足す） -->
     <section id="apps-dev" class="skills" aria-labelledby="apps-dev-title">
       <h2 id="apps-dev-title">アプリ開発中</h2>
-      <ul>
-        <li class="skill"><span class="app"><span><a class="app-link" href="https://coco-money.lovable.app/login" target="_blank" rel="noopener">Coco</a>（お金の管理をチャットで行えるアプリ）</span><span class="app-note">AIを使って開発</span></span><span class="level level-dev">開発中</span></li>
-        <li class="skill"><span>デイリーノートが続かない人向けの日記アプリ</span><span class="level level-dev">開発中</span></li>
-        <li class="skill"><span>カフェの記録やスタンプラリーができる、小さなSNSのようなアプリ</span><span class="level level-dev">開発中</span></li>
+      <ul class="tabs">
+        <li class="tab skill"><span class="app"><span><a class="app-link" href="https://coco-money.lovable.app/login" target="_blank" rel="noopener">Coco</a>（お金の管理をチャットで行えるアプリ）</span><span class="app-note">AIを使って開発</span></span><span class="level level-dev">開発中</span></li>
+        <li class="tab skill"><span>デイリーノートが続かない人向けの日記アプリ</span><span class="level level-dev">開発中</span></li>
+        <li class="tab skill"><span>カフェの記録やスタンプラリーができる、小さなSNSのようなアプリ</span><span class="level level-dev">開発中</span></li>
       </ul>
     </section>
 
     <!-- できること（1つ目を書いたら hidden を外す）
-         書き方の例: <li class="skill"><span>JavaScript</span><span class="level level-can">基本が書ける</span></li>
+         書き方の例: <li class="tab skill"><span>JavaScript</span><span class="level level-can">基本が書ける</span></li>
          勉強中から移すときは、上の「勉強中」の行を消してここに書く -->
     <section id="skills-can" class="skills" aria-labelledby="skills-can-title" hidden>
       <h2 id="skills-can-title">できること</h2>
-      <ul>
+      <ul class="tabs">
       </ul>
     </section>
 
     <!-- 資格（1つ目を書いたら hidden を外す）
-         書き方の例: <li class="skill"><span>資格の名前</span><span class="level level-cert">2027年4月 取得</span></li> -->
+         書き方の例: <li class="tab skill"><span>資格の名前</span><span class="level level-cert">2027年4月 取得</span></li> -->
     <section id="certifications" class="skills" aria-labelledby="certifications-title" hidden>
       <h2 id="certifications-title">資格</h2>
-      <ul>
+      <ul class="tabs">
       </ul>
     </section>
 
-    <footer class="footer">最終更新 2026-11-03</footer>
+    <footer class="footer">最終更新 2026-12-19</footer>
   </main>
+  <!-- タブの光と影をカーソル（スマホは指）の位置に合わせる。外と通信しない -->
+  <script src="script.js" defer></script>
 </body>
 </html>
