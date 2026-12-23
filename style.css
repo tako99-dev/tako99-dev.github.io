@@ -109,7 +109,7 @@ a.tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .tab::before,
 .tab::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .3s; }
 .tab::before { background: radial-gradient(190px circle at var(--x, 30%) var(--y, 30%), var(--lit) 0, var(--lit2) 40%, transparent 80%); }
-.tab::after { background: radial-gradient(260px circle at calc(100% - var(--x, 30%)) calc(100% - var(--y, 30%)), transparent 35%, var(--shade) 100%); }
+.tab::after { background: radial-gradient(farthest-corner circle at var(--x, 30%) var(--y, 30%), transparent 45%, var(--shade) 100%); }
 
 /* 乗せた（スマホは触れた）タブ: 光が当たり、少し大きくなり、オレンジがにじむ */
 .tab:hover, .tab:focus-within, .tab.on {
@@ -144,7 +144,9 @@ body:has(.tab.on) .tab:not(:hover):not(:focus-within):not(.on) {
 .level-can { color: var(--can); background: var(--can-bg); }
 .level-cert { color: var(--accent); background: var(--accent-bg); }
 .level-dev { color: var(--dev); background: var(--dev-bg); }
-.app { display: flex; flex-direction: column; }
+.app { display: flex; flex-direction: column; align-items: flex-start; }
+.app-name { font-weight: 700; }
+.app-desc { font-size: 14px; }
 .app-link { color: var(--accent); font-weight: 700; text-underline-offset: 3px; }
 .app-note { color: var(--sub); font-size: 12px; }
 
